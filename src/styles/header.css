@@ -1,0 +1,42 @@
+.header {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  /* background-color: #f0e7e7; */
+  height: 50px;
+  width: 100%;
+  color: brown;
+  background-color: rgb(211, 231, 231);
+}
+.header h2{
+  margin-left: 10%;
+}
+
+/* LEFT NAVBAR */
+.navbar {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-right: 15%;
+}
+
+/* links styling */
+.navbar a {
+  text-decoration: none;
+  color: rgb(134, 8, 8);
+}
+
+/* buttons if any */
+.navbar button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE LOGO */
+.header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
